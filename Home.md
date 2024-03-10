@@ -7,7 +7,7 @@ Welcome to the urban_kicks wiki!
 ##### Luisa María Polanco Rodríguez
 
 [Entregable](Entregable)
-[Guía de estilo de codificación](Guía de estilo de codificación)
-[Reglas de programación](Reglas de programación)
+[Guía de estilo de codificación](guia-de-estilo-de-codificacion)
+[Reglas de programación](reglas-de-programacion)
 
 
