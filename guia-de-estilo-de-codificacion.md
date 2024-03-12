@@ -3,6 +3,7 @@
 * Las constantes deben ser declaradas con su nombre en mayuscula y las palabras separadas con _. Ejemplo: MAX_RETRIES.
 * Las variables deben ser declaradas con su nombre en snake_case. 
 * Las aplicaciones deben llevar su nombre en singular y en minúscula.
+* Los nombres de las plantillas o archivos html deben ser escritos en snake_case.
 * Siempre usar self como primer parámetro de los métodos de instancia.
 * Siempre usar cls como primer parámetro de los métodos de clase.
 * Usar nombres de variables, clases y funciones claras que describan lo que representan o la acción que ejecutan. 
