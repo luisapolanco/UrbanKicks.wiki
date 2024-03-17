@@ -1,6 +1,6 @@
 Welcome to the urban_kicks wiki!
 ### Descripción de la aplicación
-#### Esta aplicación fue diseñada para la venta de zapatos exclusivos de diferentes marcas reconocidas. Aquí se podrá ver un extenso catalogo de diseños y hacer compras de manera virtual. 
+##### Esta aplicación fue diseñada para la venta de zapatos exclusivos de diferentes marcas reconocidas. Aquí se podrá ver un extenso catalogo de diseños y hacer compras de manera virtual. 
 ### Nombres de los integrantes
 ##### Miguel Ángel Escudero Colonia
 ##### Samuel Oviedo Paz
