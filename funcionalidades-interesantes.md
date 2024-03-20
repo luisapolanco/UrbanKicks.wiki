@@ -4,4 +4,5 @@ Se encuentra la implementación en el archivo product/views.py en la linea 10.
 Se encuentra la implementación en el archivo base/views.py en la linea 9. 
 3. Clasificación para las marcas: poder filtrar fácilmente todos los productos asociados a una marca.
 Se encuentra la implementación en el archivo product/views.py en la linea 88. 
-4. Generar pdf de orden: recibir pdf de orden generada. 
+4. Generar pdf de orden: recibir pdf de orden generada.  
+Se encuentra la implementación en el archivo order/views.py en la linea 23. 
